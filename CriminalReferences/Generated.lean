@@ -1322,6 +1322,37 @@ def selfReferences : List SelfRef := [
 /-- Lines where a part has a second point with a number it already has. -/
 def duplicatePoints : List Nat := []
 
+/-- Line 1464: військовослужбовця / одного / шести. -/
+def arrestDefinition : List Nat := [1, 6]
+/-- Line 11214: xix. -/
+def militaryChapterOpens : List Nat := [11214]
+/-- Line 6267: тридцять тисяч. -/
+def significantInNote2222 : List Nat := [30000]
+/-- Line 6468: п'ятсот. -/
+def significantInNote2322 : List Nat := [500]
+/-- Line 2751: 436 1. -/
+def liquidationNames : List Nat := [4360100]
+/-- Line 2565: 436 / 437. -/
+def groundsPointFour : List Nat := [4360000, 4370000]
+/-- Line 6492: шістдесяти п'яти тисяч / сімдесяти п'яти тисяч. -/
+def energyPartThreeFine : List Nat := [65000, 75000]
+/-- Line 6498: шістдесяти тисяч / сімдесяти тисяч. -/
+def energyPartFourFine : List Nat := [60000, 70000]
+/-- Line 6861: однієї тисячі / трьох тисяч. -/
+def huntingPartOneFine : List Nat := [1000, 3000]
+/-- Line 6867: двохсот / чотирьохсот. -/
+def huntingPartTwoFine : List Nat := [200, 400]
+/-- Line 11751: трьох / п'яти. -/
+def specialPeriodYears : List Nat := [3, 5]
+/-- Line 11757: п'яти. -/
+def martialLawYears : List Nat := [5]
+/-- Line 6084: єдиного внеску на загальнообов'язкове державне соціальне страхування / три тисячі. -/
+def contributionsLargeAmount : List Nat := [3000]
+/-- Line 1170: 109 / 114 2. -/
+def noLimitationForProsecution : List Nat := [1090000, 1140200]
+/-- Line 2004: 6. -/
+def noLimitationForSentence : List Nat := [80]
+
 theorem reference_count : references.length = 745 := rfl
 theorem self_reference_count : selfReferences.length = 553 := rfl
 
@@ -1354,6 +1385,37 @@ theorem parts_elsewhere_by_count :
 theorem self_references_missing :
     (selfReferences.filter (fun r => !r.found)).map (fun r => (r.line, r.part)) =
       [] := by
+  decide
+
+/-- The lines of the text whose sanction names arrest. -/
+def sanctionsWithArrest : List Nat := [3321, 3924, 5463, 8031, 8967, 8973, 10179, 11373, 11565]
+
+/-- Article 60 defines arrest as holding a convicted serviceman. Seven of the nine sanctions
+that name arrest stand before the chapter on military offences. -/
+theorem arrest_outside_the_military_chapter :
+    (sanctionsWithArrest.filter (fun l => militaryChapterOpens.all (fun c => decide (l < c)))).length = 7 := by
+  decide
+
+/-- Two notes define «значний розмір» for article 232-2: thirty thousand and five hundred. -/
+theorem two_thresholds_for_one_article : significantInNote2222 = [30000] ∧ significantInNote2322 = [500] := by
+  decide
+
+/-- Article 96-9 names article 436-1; point 4 of article 96-3 goes from 436 to 437. -/
+theorem liquidation_names_an_article_outside_the_grounds :
+    liquidationNames.all (fun a => !groundsPointFour.contains a) = true := by
+  decide
+
+/-- Article 232-3: both bounds of the fine of part four (organised group) are below part three. -/
+theorem organised_group_is_fined_less :
+    (energyPartFourFine.zip energyPartThreeFine).all (fun p => decide (p.1 < p.2)) = true := by
+  decide
+
+/-- Article 248: the highest fine of part two (an official) is below the lowest fine of part one. -/
+theorem official_is_fined_less : huntingPartTwoFine.getLast? = some 400 ∧ huntingPartOneFine.head? = some 1000 ∧ 400 < 1000 := by
+  decide
+
+/-- Article 421: the special period has a lower bound of three years; martial law has none. -/
+theorem martial_law_has_no_lower_bound : specialPeriodYears = [3, 5] ∧ martialLawYears = [5] := by
   decide
 
 end CriminalReferences.Generated

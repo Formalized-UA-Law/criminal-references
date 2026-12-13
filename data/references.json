@@ -16367,13 +16367,210 @@
     }
   ],
   "duplicatePoints": [],
-  "pins": [],
-  "guards": [],
+  "pins": [
+    {
+      "line": 1464,
+      "name": "arrestDefinition",
+      "words": [
+        "військовослужбовця",
+        "одного",
+        "шести"
+      ],
+      "values": [
+        1,
+        6
+      ]
+    },
+    {
+      "line": 11214,
+      "name": "militaryChapterOpens",
+      "words": [
+        "xix"
+      ],
+      "values": [
+        11214
+      ]
+    },
+    {
+      "line": 6267,
+      "name": "significantInNote2222",
+      "words": [
+        "тридцять тисяч"
+      ],
+      "values": [
+        30000
+      ]
+    },
+    {
+      "line": 6468,
+      "name": "significantInNote2322",
+      "words": [
+        "п'ятсот"
+      ],
+      "values": [
+        500
+      ]
+    },
+    {
+      "line": 2751,
+      "name": "liquidationNames",
+      "words": [
+        "436 1"
+      ],
+      "values": [
+        4360100
+      ]
+    },
+    {
+      "line": 2565,
+      "name": "groundsPointFour",
+      "words": [
+        "436",
+        "437"
+      ],
+      "values": [
+        4360000,
+        4370000
+      ]
+    },
+    {
+      "line": 6492,
+      "name": "energyPartThreeFine",
+      "words": [
+        "шістдесяти п'яти тисяч",
+        "сімдесяти п'яти тисяч"
+      ],
+      "values": [
+        65000,
+        75000
+      ]
+    },
+    {
+      "line": 6498,
+      "name": "energyPartFourFine",
+      "words": [
+        "шістдесяти тисяч",
+        "сімдесяти тисяч"
+      ],
+      "values": [
+        60000,
+        70000
+      ]
+    },
+    {
+      "line": 6861,
+      "name": "huntingPartOneFine",
+      "words": [
+        "однієї тисячі",
+        "трьох тисяч"
+      ],
+      "values": [
+        1000,
+        3000
+      ]
+    },
+    {
+      "line": 6867,
+      "name": "huntingPartTwoFine",
+      "words": [
+        "двохсот",
+        "чотирьохсот"
+      ],
+      "values": [
+        200,
+        400
+      ]
+    },
+    {
+      "line": 11751,
+      "name": "specialPeriodYears",
+      "words": [
+        "трьох",
+        "п'яти"
+      ],
+      "values": [
+        3,
+        5
+      ]
+    },
+    {
+      "line": 11757,
+      "name": "martialLawYears",
+      "words": [
+        "п'яти"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 6084,
+      "name": "contributionsLargeAmount",
+      "words": [
+        "єдиного внеску на загальнообов'язкове державне соціальне страхування",
+        "три тисячі"
+      ],
+      "values": [
+        3000
+      ]
+    },
+    {
+      "line": 1170,
+      "name": "noLimitationForProsecution",
+      "words": [
+        "109",
+        "114 2"
+      ],
+      "values": [
+        1090000,
+        1140200
+      ]
+    },
+    {
+      "line": 2004,
+      "name": "noLimitationForSentence",
+      "words": [
+        "6"
+      ],
+      "values": [
+        80
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "name": "sanctionsWithArrest",
+      "lines": [
+        3321,
+        3924,
+        5463,
+        8031,
+        8967,
+        8973,
+        10179,
+        11373,
+        11565
+      ]
+    },
+    {
+      "name": "article4361Named",
+      "lines": [
+        2751,
+        12054
+      ]
+    },
+    {
+      "name": "nationalSecurityRange",
+      "lines": [
+        1170
+      ]
+    }
+  ],
   "blocks": [],
   "counts": {
     "reference": 745,
     "selfReference": 553,
-    "pin": 0
+    "pin": 15
   },
   "tallies": {
     "byKind": {

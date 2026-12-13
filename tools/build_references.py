@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Check the links of the text to its own anchors.
+"""Check the links of the Criminal Code to its own anchors, and pin provisions that do not agree.
 
 Every link of the text to an anchor of the same text is read: the article and
 the part its words name, and the article and the part its anchor stands in.
 References in words to a part or a point, of the same article or of another,
 are checked against the parts and points that article has.
+
+Pinned by their wording: the definition of arrest in article 60 and every
+sanction that names arrest; two thresholds for one term in article 232-2; the
+list of article 96-9 against the grounds of article 96-3; three qualified parts
+punished more lightly than the part before them; the note to article 212-1; the
+exceptions from limitation in articles 49 and 80.
 """
 
 from __future__ import annotations
@@ -40,11 +46,36 @@ TITLE_ON_NEXT_LINE = True
 BODY_NOTES = frozenset()
 
 # (line, name, wording on the softened line, the words it must capture, their values)
-PINS = []
+PINS = [
+    (1464, "arrestDefinition", r"^1 покарання у виді арешту полягає в триманні засудженого (військовослужбовця) в умовах ізоляції на гауптвахті і встановлюється на строк від (\S+) до (\S+) місяців$",
+     ("військовослужбовця", "одного", "шести"), (1, 6)),
+    (11214, "militaryChapterOpens", r"^розділ (xix) кримінальні правопорушення проти встановленого порядку несення військової служби", ("xix",), (11214,)),
+    (6267, "significantInNote2222", r"^примітка 1 значним розміром у статтях 222 2 та 232 2 вважається розмір що у (\S+ \S+) і більше разів перевищує", ("тридцять тисяч",), (30000,)),
+    (6468, "significantInNote2322", r"^примітка у цій статті матеріальна шкода вважається заподіяною у значному розмірі якщо її розмір у (\S+) і більше разів перевищує", ("п'ятсот",), (500,)),
+    (2751, "liquidationNames", r"258 6 301 1 303 260 262 306 436 (436 1) 437 439 442 442 1 444 447 цього кодексу$", ("436 1",), (4360100,)),
+    (2565, "groundsPointFour", r"статтями 160 260 262 (436) (437) 439 442 442 1 444 447 цього кодексу$", ("436", "437"), (4360000, 4370000)),
+    (6492, "energyPartThreeFine", r"^караються штрафом від (\S+ \S+ \S+) до (\S+ \S+ \S+) неоподатковуваних мінімумів", ("шістдесяти п'яти тисяч", "сімдесяти п'яти тисяч"), (65000, 75000)),
+    (6498, "energyPartFourFine", r"^караються штрафом від (\S+ \S+) до (\S+ \S+) неоподатковуваних мінімумів", ("шістдесяти тисяч", "сімдесяти тисяч"), (60000, 70000)),
+    (6861, "huntingPartOneFine", r"^караються штрафом від (\S+ \S+) до (\S+ \S+) неоподатковуваних мінімумів", ("однієї тисячі", "трьох тисяч"), (1000, 3000)),
+    (6867, "huntingPartTwoFine", r"^караються штрафом від (\S+) до (\S+) неоподатковуваних мінімумів", ("двохсот", "чотирьохсот"), (200, 400)),
+    (11751, "specialPeriodYears", r"^карається позбавленням волі на строк від (\S+) до (\S+) років$", ("трьох", "п'яти"), (3, 5)),
+    (11757, "martialLawYears", r"^карається позбавленням волі на строк до (\S+) років$", ("п'яти",), (5,)),
+    (6084, "contributionsLargeAmount",
+     r"під великим розміром коштів слід розуміти суми (єдиного внеску на загальнообов.?язкове державне соціальне страхування) які в (\S+ \S+) і більше разів",
+     ("єдиного внеску на загальнообов'язкове державне соціальне страхування", "три тисячі"), (3000,)),
+    (1170, "noLimitationForProsecution",
+     r"^5 давність не застосовується у разі вчинення кримінальних правопорушень проти основ національної безпеки україни передбачених статтями (109) (114 2) катування",
+     ("109", "114 2"), (1090000, 1140200)),
+    (2004, "noLimitationForSentence", r"^(6) давність не застосовується у разі засудження за катування передбачене частиною третьою статті 127", ("6",), (80,)),
+]
 # (name, wording on the softened line, the lines that must have it and no other)
-GUARDS = []
+GUARDS = [
+    ("sanctionsWithArrest", r"\bарештом на строк\b", [3321, 3924, 5463, 8031, 8967, 8973, 10179, 11373, 11565]),
+    ("article4361Named", r"\b436 1\b", [2751, 12054]),
+    ("nationalSecurityRange", r"статтями 109 114 2\b", [1170]),
+]
 
-EXPECTED_COUNTS = {'reference': 745, 'selfReference': 553, 'pin': 0}
+EXPECTED_COUNTS = {'reference': 745, 'selfReference': 553, 'pin': 15}
 EXPECTED_TALLIES = {'byKind': {'article': 196, 'bareArticle': 335, 'other': 68, 'part': 110, 'point': 36},
  'notInForce': [],
  'anchorMissing': [],
@@ -54,7 +85,39 @@ EXPECTED_TALLIES = {'byKind': {'article': 196, 'bareArticle': 335, 'other': 68, 
  'selfMissing': [],
  'duplicatePoints': []}
 
-EXTRA_LEAN = []
+EXTRA_LEAN = [
+    "/-- The lines of the text whose sanction names arrest. -/",
+    "def sanctionsWithArrest : List Nat := [3321, 3924, 5463, 8031, 8967, 8973, 10179, 11373, 11565]",
+    "",
+    "/-- Article 60 defines arrest as holding a convicted serviceman. Seven of the nine sanctions",
+    "that name arrest stand before the chapter on military offences. -/",
+    "theorem arrest_outside_the_military_chapter :",
+    "    (sanctionsWithArrest.filter (fun l => militaryChapterOpens.all (fun c => decide (l < c)))).length = 7 := by",
+    "  decide",
+    "",
+    "/-- Two notes define «значний розмір» for article 232-2: thirty thousand and five hundred. -/",
+    "theorem two_thresholds_for_one_article : significantInNote2222 = [30000] ∧ significantInNote2322 = [500] := by",
+    "  decide",
+    "",
+    "/-- Article 96-9 names article 436-1; point 4 of article 96-3 goes from 436 to 437. -/",
+    "theorem liquidation_names_an_article_outside_the_grounds :",
+    "    liquidationNames.all (fun a => !groundsPointFour.contains a) = true := by",
+    "  decide",
+    "",
+    "/-- Article 232-3: both bounds of the fine of part four (organised group) are below part three. -/",
+    "theorem organised_group_is_fined_less :",
+    "    (energyPartFourFine.zip energyPartThreeFine).all (fun p => decide (p.1 < p.2)) = true := by",
+    "  decide",
+    "",
+    "/-- Article 248: the highest fine of part two (an official) is below the lowest fine of part one. -/",
+    "theorem official_is_fined_less : huntingPartTwoFine.getLast? = some 400 ∧ huntingPartOneFine.head? = some 1000 ∧ 400 < 1000 := by",
+    "  decide",
+    "",
+    "/-- Article 421: the special period has a lower bound of three years; martial law has none. -/",
+    "theorem martial_law_has_no_lower_bound : specialPeriodYears = [3, 5] ∧ martialLawYears = [5] := by",
+    "  decide",
+    "",
+]
 
 
 ANCHOR_RE = re.compile(r'^<a id="n(\d+)"></a>\s*$')
