@@ -16535,6 +16535,139 @@
       "values": [
         80
       ]
+    },
+    {
+      "line": 705,
+      "name": "youngOffendersArticles",
+      "words": [
+        "112",
+        "348",
+        "379",
+        "400",
+        "443",
+        "147",
+        "349",
+        "194",
+        "347",
+        "352",
+        "378"
+      ],
+      "values": [
+        348,
+        349,
+        347
+      ]
+    },
+    {
+      "line": 1284,
+      "name": "pleaFineFirst",
+      "words": [
+        "нетяжкого злочину"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 1287,
+      "name": "pleaFineSecond",
+      "words": [
+        "тяжкого злочину"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 1290,
+      "name": "pleaFineThird",
+      "words": [
+        "особливо тяжкого злочину"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 1404,
+      "name": "confiscationRule",
+      "words": [
+        "тяжкі та особливо тяжкі корисливі злочини",
+        "основ національної безпеки україни та громадської безпеки"
+      ],
+      "values": [
+        59
+      ]
+    },
+    {
+      "line": 12036,
+      "name": "chapterTwentyOpens",
+      "words": [
+        "xx"
+      ],
+      "values": [
+        12036
+      ]
+    },
+    {
+      "line": 12060,
+      "name": "symbolsSanction",
+      "words": [
+        "п'яти",
+        "з конфіскацією майна"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 9822,
+      "name": "extortionDefinedFor",
+      "words": [
+        "354",
+        "368",
+        "368 3",
+        "368 4"
+      ],
+      "values": [
+        3540000,
+        3680000,
+        3680300,
+        3680400
+      ]
+    },
+    {
+      "line": 10542,
+      "name": "influenceWithExtortion",
+      "words": [
+        "3"
+      ],
+      "values": [
+        3690200
+      ]
+    },
+    {
+      "line": 10149,
+      "name": "officialsDefinedFor",
+      "words": [
+        "364",
+        "368",
+        "368 5",
+        "369"
+      ],
+      "values": [
+        3680500
+      ]
+    },
+    {
+      "line": 10467,
+      "name": "enrichmentSubject",
+      "words": [
+        "особою уповноваженою на виконання функцій держави або місцевого самоврядування"
+      ],
+      "values": [
+        3680500
+      ]
     }
   ],
   "guards": [
@@ -16564,13 +16697,47 @@
       "lines": [
         1170
       ]
+    },
+    {
+      "name": "sibling3451",
+      "lines": [
+        9534
+      ]
+    },
+    {
+      "name": "sibling3471",
+      "lines": [
+        9561,
+        9609
+      ]
+    },
+    {
+      "name": "sibling3481",
+      "lines": [
+        9561,
+        9639
+      ]
+    },
+    {
+      "name": "sibling3491",
+      "lines": [
+        9663
+      ]
+    },
+    {
+      "name": "symbolsSanctions",
+      "lines": [
+        3207,
+        12060,
+        12084
+      ]
     }
   ],
   "blocks": [],
   "counts": {
     "reference": 745,
     "selfReference": 553,
-    "pin": 15
+    "pin": 26
   },
   "tallies": {
     "byKind": {

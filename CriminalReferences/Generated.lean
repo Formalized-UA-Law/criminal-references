@@ -1352,6 +1352,28 @@ def contributionsLargeAmount : List Nat := [3000]
 def noLimitationForProsecution : List Nat := [1090000, 1140200]
 /-- Line 2004: 6. -/
 def noLimitationForSentence : List Nat := [80]
+/-- Line 705: 112 / 348 / 379 / 400 / 443 / 147 / 349 / 194 / 347 / 352 / 378. -/
+def youngOffendersArticles : List Nat := [348, 349, 347]
+/-- Line 1284: нетяжкого злочину. -/
+def pleaFineFirst : List Nat := [1]
+/-- Line 1287: тяжкого злочину. -/
+def pleaFineSecond : List Nat := [2]
+/-- Line 1290: особливо тяжкого злочину. -/
+def pleaFineThird : List Nat := [3]
+/-- Line 1404: тяжкі та особливо тяжкі корисливі злочини / основ національної безпеки україни та громадської безпеки. -/
+def confiscationRule : List Nat := [59]
+/-- Line 12036: xx. -/
+def chapterTwentyOpens : List Nat := [12036]
+/-- Line 12060: п'яти / з конфіскацією майна. -/
+def symbolsSanction : List Nat := [5]
+/-- Line 9822: 354 / 368 / 368 3 / 368 4. -/
+def extortionDefinedFor : List Nat := [3540000, 3680000, 3680300, 3680400]
+/-- Line 10542: 3. -/
+def influenceWithExtortion : List Nat := [3690200]
+/-- Line 10149: 364 / 368 / 368 5 / 369. -/
+def officialsDefinedFor : List Nat := [3680500]
+/-- Line 10467: особою уповноваженою на виконання функцій держави або місцевого самоврядування. -/
+def enrichmentSubject : List Nat := [3680500]
 
 theorem reference_count : references.length = 745 := rfl
 theorem self_reference_count : selfReferences.length = 553 := rfl
@@ -1416,6 +1438,26 @@ theorem official_is_fined_less : huntingPartTwoFine.getLast? = some 400 ∧ hunt
 
 /-- Article 421: the special period has a lower bound of three years; martial law has none. -/
 theorem martial_law_has_no_lower_bound : specialPeriodYears = [3, 5] ∧ martialLawYears = [5] := by
+  decide
+
+/-- Article 22 lists articles 347, 348, 349; their siblings 345-1, 347-1, 348-1, 349-1 are
+named nowhere in it (a guard of the builder pins the lines that name them). -/
+theorem young_offenders_list_has_the_three : youngOffendersArticles = [348, 349, 347] := by
+  decide
+
+/-- The additional fine of a plea deal has three brackets, all for a «злочин»; none for a
+misdemeanor. -/
+theorem plea_fine_has_three_brackets : pleaFineFirst ++ pleaFineSecond ++ pleaFineThird = [1, 2, 3] := by
+  decide
+
+/-- Sanctions with confiscation for an offence punished by up to five years, in the chapter
+that opens after the chapters article 59 names. -/
+theorem confiscation_for_a_lesser_offence : symbolsSanction = [5] ∧ confiscationRule = [59] := by
+  decide
+
+/-- The definition of extortion names four articles; article 369-2 uses the term and is not one. -/
+theorem extortion_is_used_outside_its_definition :
+    influenceWithExtortion.all (fun a => !extortionDefinedFor.contains a) = true := by
   decide
 
 end CriminalReferences.Generated
