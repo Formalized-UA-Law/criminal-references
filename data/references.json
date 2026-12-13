@@ -16732,6 +16732,478 @@
       "values": [
         399
       ]
+    },
+    {
+      "line": 12003,
+      "name": "emblemInPartOne",
+      "words": [
+        "1",
+        "носіння в районі воєнних дій символіки червоного хреста червоного півмісяця червоного кристала особами які не мають на те права"
+      ],
+      "values": [
+        435
+      ]
+    },
+    {
+      "line": 12009,
+      "name": "emblemInPartTwo",
+      "words": [
+        "2",
+        "носіння в районі воєнних дій символіки червоного хреста червоного півмісяця червоного кристала особами які не мають на те права"
+      ],
+      "values": [
+        435
+      ]
+    },
+    {
+      "line": 12006,
+      "name": "emblemPartOneSanction",
+      "words": [
+        "пробаційним наглядом",
+        "двох"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 12012,
+      "name": "emblemPartTwoSanction",
+      "words": [
+        "позбавленням волі",
+        "двох"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 9951,
+      "name": "restrictionNamedTwice",
+      "words": [
+        "обмеженням волі на строк від одного до трьох років",
+        "обмеженням волі на той самий строк"
+      ],
+      "values": [
+        3,
+        2
+      ]
+    },
+    {
+      "line": 12429,
+      "name": "finalProvisionRefersTo",
+      "words": [
+        "другої",
+        "102"
+      ],
+      "values": [
+        102,
+        2
+      ]
+    },
+    {
+      "line": 9015,
+      "name": "releaseNamesActs",
+      "words": [
+        "їх ввезення на територію україни вивезення з території україни транзит через її територію"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 8997,
+      "name": "partOneNamesActs",
+      "words": [
+        "виготовлення придбання перевезення пересилання зберігання з метою збуту або збут"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 10473,
+      "name": "authorisedPersonsFirst",
+      "words": [
+        "підпункті ґ"
+      ],
+      "values": [
+        3680500
+      ]
+    },
+    {
+      "line": 10548,
+      "name": "authorisedPersonsSecond",
+      "words": [
+        "підпункті а"
+      ],
+      "values": [
+        3690200
+      ]
+    },
+    {
+      "line": 8280,
+      "name": "monumentInPartTwo",
+      "words": [
+        "пам'ятника спорудженого в пам'ять тих хто боровся проти нацизму в роки другої світової війни"
+      ],
+      "values": [
+        297
+      ]
+    },
+    {
+      "line": 8286,
+      "name": "monumentInPartThree",
+      "words": [
+        "пам'ятника спорудженого в пам'ять тих хто боровся проти нацизму в роки другої світової війни"
+      ],
+      "values": [
+        297
+      ]
+    },
+    {
+      "line": 8283,
+      "name": "monumentPartTwoYears",
+      "words": [
+        "трьох",
+        "п'яти"
+      ],
+      "values": [
+        3,
+        5
+      ]
+    },
+    {
+      "line": 8289,
+      "name": "monumentPartThreeYears",
+      "words": [
+        "чотирьох",
+        "семи"
+      ],
+      "values": [
+        4,
+        7
+      ]
+    },
+    {
+      "line": 7032,
+      "name": "influenceDefinedFor",
+      "words": [
+        "255 1",
+        "255 3"
+      ],
+      "values": [
+        2550000,
+        2550100,
+        2550300
+      ]
+    },
+    {
+      "line": 7068,
+      "name": "influenceInGathering",
+      "words": [
+        "злочинний вплив"
+      ],
+      "values": [
+        2550200
+      ]
+    },
+    {
+      "line": 7272,
+      "name": "influenceInTerrorFinancing",
+      "words": [
+        "злочинний вплив"
+      ],
+      "values": [
+        2580400
+      ]
+    },
+    {
+      "line": 10182,
+      "name": "benefitDefinedFor",
+      "words": [
+        "364",
+        "364 1",
+        "365 2",
+        "368",
+        "368 3",
+        "368 4",
+        "369",
+        "369 2",
+        "370"
+      ],
+      "values": [
+        3640000,
+        3640100,
+        3650200,
+        3680000,
+        3680300,
+        3680400,
+        3690000,
+        3690200,
+        3700000
+      ]
+    },
+    {
+      "line": 10557,
+      "name": "benefitInSportArticle",
+      "words": [
+        "неправомірної вигоди"
+      ],
+      "values": [
+        3690300
+      ]
+    },
+    {
+      "line": 9894,
+      "name": "forgeryFineCap",
+      "words": [
+        "однієї тисячі"
+      ],
+      "values": [
+        1000
+      ]
+    },
+    {
+      "line": 9900,
+      "name": "officialForgeryFineCap",
+      "words": [
+        "двохсот"
+      ],
+      "values": [
+        200
+      ]
+    },
+    {
+      "line": 7425,
+      "name": "weaponsPartOneObjects",
+      "words": [
+        "вибухових пристроїв"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 7437,
+      "name": "weaponsRobberyObjects",
+      "words": [
+        "бойових припасів вибухових речовин або радіоактивних матеріалів"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 8502,
+      "name": "vulnerableStateAlsoUsedIn",
+      "words": [
+        "уразливого стану особи"
+      ],
+      "values": [
+        3010200
+      ]
+    },
+    {
+      "line": 1770,
+      "name": "restrictionPerPrisonDay",
+      "words": [
+        "два"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 1773,
+      "name": "correctivePerPrisonDay",
+      "words": [
+        "три"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 1776,
+      "name": "communityHoursPerPrisonDay",
+      "words": [
+        "вісім"
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "line": 1791,
+      "name": "correctivePerRestrictionDay",
+      "words": [
+        "три"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 1794,
+      "name": "communityHoursPerRestrictionDay",
+      "words": [
+        "обмеження волі або арешту",
+        "вісім"
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "line": 1764,
+      "name": "arrestPerPrisonDay",
+      "words": [
+        "один",
+        "арешту"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 1482,
+      "name": "restrictionNotAppliedTo",
+      "words": [
+        "не застосовується",
+        "вагітних жінок",
+        "чотирнадцяти"
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "line": 1950,
+      "name": "releaseFromRestrictionOf",
+      "words": [
+        "обмеження волі",
+        "вагітним жінкам",
+        "семи"
+      ],
+      "values": [
+        7
+      ]
+    },
+    {
+      "line": 1149,
+      "name": "adultLimitationYears",
+      "words": [
+        "три"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 3096,
+      "name": "minorLimitationYears",
+      "words": [
+        "п'ять"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 1977,
+      "name": "enforcementBracketOne",
+      "words": [
+        "менш суворого ніж обмеження волі"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 1980,
+      "name": "enforcementBracketTwo",
+      "words": [
+        "обмеження волі"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 1236,
+      "name": "battalionInLadder",
+      "words": [
+        "10"
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "line": 1611,
+      "name": "conspiracyRefersTo",
+      "words": [
+        "друга",
+        "третя"
+      ],
+      "values": [
+        2,
+        3
+      ]
+    },
+    {
+      "line": 798,
+      "name": "organisedGroupPart",
+      "words": [
+        "3",
+        "організованою групою"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 2820,
+      "name": "fundsOfWhat",
+      "words": [
+        "операцій"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 2865,
+      "name": "noteDefinesFundsOf",
+      "words": [
+        "організацій"
+      ],
+      "values": [
+        9
+      ]
+    },
+    {
+      "line": 4419,
+      "name": "closeRelativesDefinedFor",
+      "words": [
+        "155",
+        "156"
+      ],
+      "values": [
+        155,
+        156
+      ]
+    },
+    {
+      "line": 5283,
+      "name": "closeRelativesUsedIn",
+      "words": [
+        "близькими родичами"
+      ],
+      "values": [
+        189
+      ]
     }
   ],
   "guards": [
@@ -16801,7 +17273,7 @@
   "counts": {
     "reference": 745,
     "selfReference": 553,
-    "pin": 31
+    "pin": 74
   },
   "tallies": {
     "byKind": {

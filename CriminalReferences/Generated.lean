@@ -1384,6 +1384,92 @@ def vulnerableStateUsedIn : List Nat := [2580100]
 def especiallyLargeDefinedFor : List Nat := [185, 186, 187, 189, 190, 191, 194]
 /-- Line 11172: особливо великих розмірах. -/
 def especiallyLargeUsedIn : List Nat := [399]
+/-- Line 12003: 1 / носіння в районі воєнних дій символіки червоного хреста червоного півмісяця червоного кристала особами які не мають на те права. -/
+def emblemInPartOne : List Nat := [435]
+/-- Line 12009: 2 / носіння в районі воєнних дій символіки червоного хреста червоного півмісяця червоного кристала особами які не мають на те права. -/
+def emblemInPartTwo : List Nat := [435]
+/-- Line 12006: пробаційним наглядом / двох. -/
+def emblemPartOneSanction : List Nat := [2]
+/-- Line 12012: позбавленням волі / двох. -/
+def emblemPartTwoSanction : List Nat := [2]
+/-- Line 9951: обмеженням волі на строк від одного до трьох років / обмеженням волі на той самий строк. -/
+def restrictionNamedTwice : List Nat := [3, 2]
+/-- Line 12429: другої / 102. -/
+def finalProvisionRefersTo : List Nat := [102, 2]
+/-- Line 9015: їх ввезення на територію україни вивезення з території україни транзит через її територію. -/
+def releaseNamesActs : List Nat := [4]
+/-- Line 8997: виготовлення придбання перевезення пересилання зберігання з метою збуту або збут. -/
+def partOneNamesActs : List Nat := [1]
+/-- Line 10473: підпункті ґ. -/
+def authorisedPersonsFirst : List Nat := [3680500]
+/-- Line 10548: підпункті а. -/
+def authorisedPersonsSecond : List Nat := [3690200]
+/-- Line 8280: пам'ятника спорудженого в пам'ять тих хто боровся проти нацизму в роки другої світової війни. -/
+def monumentInPartTwo : List Nat := [297]
+/-- Line 8286: пам'ятника спорудженого в пам'ять тих хто боровся проти нацизму в роки другої світової війни. -/
+def monumentInPartThree : List Nat := [297]
+/-- Line 8283: трьох / п'яти. -/
+def monumentPartTwoYears : List Nat := [3, 5]
+/-- Line 8289: чотирьох / семи. -/
+def monumentPartThreeYears : List Nat := [4, 7]
+/-- Line 7032: 255 1 / 255 3. -/
+def influenceDefinedFor : List Nat := [2550000, 2550100, 2550300]
+/-- Line 7068: злочинний вплив. -/
+def influenceInGathering : List Nat := [2550200]
+/-- Line 7272: злочинний вплив. -/
+def influenceInTerrorFinancing : List Nat := [2580400]
+/-- Line 10182: 364 / 364 1 / 365 2 / 368 / 368 3 / 368 4 / 369 / 369 2 / 370. -/
+def benefitDefinedFor : List Nat := [3640000, 3640100, 3650200, 3680000, 3680300, 3680400, 3690000, 3690200, 3700000]
+/-- Line 10557: неправомірної вигоди. -/
+def benefitInSportArticle : List Nat := [3690300]
+/-- Line 9894: однієї тисячі. -/
+def forgeryFineCap : List Nat := [1000]
+/-- Line 9900: двохсот. -/
+def officialForgeryFineCap : List Nat := [200]
+/-- Line 7425: вибухових пристроїв. -/
+def weaponsPartOneObjects : List Nat := [1]
+/-- Line 7437: бойових припасів вибухових речовин або радіоактивних матеріалів. -/
+def weaponsRobberyObjects : List Nat := [3]
+/-- Line 8502: уразливого стану особи. -/
+def vulnerableStateAlsoUsedIn : List Nat := [3010200]
+/-- Line 1770: два. -/
+def restrictionPerPrisonDay : List Nat := [2]
+/-- Line 1773: три. -/
+def correctivePerPrisonDay : List Nat := [3]
+/-- Line 1776: вісім. -/
+def communityHoursPerPrisonDay : List Nat := [8]
+/-- Line 1791: три. -/
+def correctivePerRestrictionDay : List Nat := [3]
+/-- Line 1794: обмеження волі або арешту / вісім. -/
+def communityHoursPerRestrictionDay : List Nat := [8]
+/-- Line 1764: один / арешту. -/
+def arrestPerPrisonDay : List Nat := [1]
+/-- Line 1482: не застосовується / вагітних жінок / чотирнадцяти. -/
+def restrictionNotAppliedTo : List Nat := [14]
+/-- Line 1950: обмеження волі / вагітним жінкам / семи. -/
+def releaseFromRestrictionOf : List Nat := [7]
+/-- Line 1149: три. -/
+def adultLimitationYears : List Nat := [3]
+/-- Line 3096: п'ять. -/
+def minorLimitationYears : List Nat := [5]
+/-- Line 1977: менш суворого ніж обмеження волі. -/
+def enforcementBracketOne : List Nat := [1]
+/-- Line 1980: обмеження волі. -/
+def enforcementBracketTwo : List Nat := [2]
+/-- Line 1236: 10. -/
+def battalionInLadder : List Nat := [10]
+/-- Line 1611: друга / третя. -/
+def conspiracyRefersTo : List Nat := [2, 3]
+/-- Line 798: 3 / організованою групою. -/
+def organisedGroupPart : List Nat := [3]
+/-- Line 2820: операцій. -/
+def fundsOfWhat : List Nat := [2]
+/-- Line 2865: організацій. -/
+def noteDefinesFundsOf : List Nat := [9]
+/-- Line 4419: 155 / 156. -/
+def closeRelativesDefinedFor : List Nat := [155, 156]
+/-- Line 5283: близькими родичами. -/
+def closeRelativesUsedIn : List Nat := [189]
 
 theorem reference_count : references.length = 745 := rfl
 theorem self_reference_count : selfReferences.length = 553 := rfl
@@ -1480,6 +1566,61 @@ theorem terms_used_outside_their_definitions :
 /-- The note to article 201-2 names one set of things for the first threshold and another
 for the second. -/
 theorem aid_note_thresholds : aidNoteObjects = [350, 1000] := by
+  decide
+
+/-- Article 435 opens both parts with the same act; the sanctions differ. -/
+theorem same_act_in_two_parts : emblemInPartOne = emblemInPartTwo ∧ emblemPartOneSanction = emblemPartTwoSanction := by
+  decide
+
+/-- One sanction of article 360 names restriction of liberty twice, with two upper terms. -/
+theorem one_penalty_two_terms : restrictionNamedTwice = [3, 2] := by
+  decide
+
+/-- The same monument stands in parts two and three of article 297; part three is heavier. -/
+theorem monument_is_in_both_parts :
+    monumentInPartTwo = monumentInPartThree ∧ (monumentPartTwoYears.zip monumentPartThreeYears).all (fun p => decide (p.1 < p.2)) = true := by
+  decide
+
+/-- «Злочинний вплив» and «неправомірна вигода» are used in articles their definitions do not name. -/
+theorem two_more_terms_outside_their_definitions :
+    (influenceInGathering ++ influenceInTerrorFinancing).all (fun a => !influenceDefinedFor.contains a) = true ∧
+      benefitInSportArticle.all (fun a => !benefitDefinedFor.contains a) = true := by
+  decide
+
+/-- The forgery by a notary or registrar has a fine cap lower than the plain forgery. -/
+theorem special_subject_has_a_lower_cap :
+    (officialForgeryFineCap.zip forgeryFineCap).all (fun p => decide (p.1 < p.2)) = true := by
+  decide
+
+/-- Wordings of the linear read of the second half of the Code. -/
+theorem linear_read_second_half :
+    finalProvisionRefersTo = [102, 2] ∧ releaseNamesActs = [4] ∧ partOneNamesActs = [1] ∧ authorisedPersonsFirst = [3680500] ∧
+      authorisedPersonsSecond = [3690200] ∧ weaponsPartOneObjects = [1] ∧ weaponsRobberyObjects = [3] ∧ vulnerableStateAlsoUsedIn = [3010200] := by
+  decide
+
+/-- Article 72: a day of imprisonment is two days of restriction of liberty and three days of
+corrective work; yet a day of restriction of liberty is also three days of corrective work,
+and eight hours of community work answer both a day of imprisonment and a day of restriction. -/
+theorem conversion_ratios_do_not_agree :
+    (restrictionPerPrisonDay.zip correctivePerRestrictionDay).all (fun p => decide (p.1 * p.2 ≠ 3)) = true ∧
+      correctivePerPrisonDay = [3] ∧ communityHoursPerPrisonDay = communityHoursPerRestrictionDay ∧ restrictionPerPrisonDay = [2] := by
+  decide
+
+/-- A minor's limitation period for a non-grave crime is longer than an adult's shortest one. -/
+theorem minor_waits_longer :
+    (adultLimitationYears.zip minorLimitationYears).all (fun p => decide (p.1 < p.2)) = true := by
+  decide
+
+/-- The aggravating circumstance cites part three of article 28, which is the organised group. -/
+theorem conspiracy_cites_the_organised_group :
+    organisedGroupPart.all (conspiracyRefersTo.contains ·) = true := by
+  decide
+
+/-- Wordings of the linear read of the first half of the Code. -/
+theorem linear_read_first_half :
+    arrestPerPrisonDay = [1] ∧ restrictionNotAppliedTo = [14] ∧ releaseFromRestrictionOf = [7] ∧ enforcementBracketOne = [1] ∧
+      enforcementBracketTwo = [2] ∧ battalionInLadder = [10] ∧ fundsOfWhat = [2] ∧ noteDefinesFundsOf = [9] ∧
+      closeRelativesUsedIn.all (fun a => !closeRelativesDefinedFor.contains a) = true := by
   decide
 
 end CriminalReferences.Generated
