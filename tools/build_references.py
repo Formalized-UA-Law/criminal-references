@@ -80,6 +80,12 @@ PINS = [
     (10542, "influenceWithExtortion", r"^(3) прийняття пропозиції обіцянки або одержання неправомірної вигоди .* поєднане з вимаганням такої вигоди$", ("3",), (3690200,)),
     (10149, "officialsDefinedFor", r"^примітка 1 службовими особами у статтях (364) (368) (368 5) (369) цього кодексу є особи", ("364", "368", "368 5", "369"), (3680500,)),
     (10467, "enrichmentSubject", r"^1 набуття (особою уповноваженою на виконання функцій держави або місцевого самоврядування) активів", ("особою уповноваженою на виконання функцій держави або місцевого самоврядування",), (3680500,)),
+    (5712, "aidNoteObjects", r"у значному розмірі якщо загальна вартість такої (гуманітарної допомоги благодійних пожертв або безоплатної допомоги) у триста п.?ятдесят і більше разів .* у великому розмірі якщо загальна вартість (товарів безоплатної допомоги або грошової допомоги) у тисячу і більше разів",
+     ("гуманітарної допомоги благодійних пожертв або безоплатної допомоги", "товарів безоплатної допомоги або грошової допомоги"), (350, 1000)),
+    (4191, "vulnerableStateDefinedFor", r"^2 у статтях (149) та (303) цього кодексу під уразливим станом особи слід розуміти", ("149", "303"), (1490000, 3030000)),
+    (7206, "vulnerableStateUsedIn", r"з використанням обману шантажу (уразливого стану особи) або із застосуванням", ("уразливого стану особи",), (2580100,)),
+    (5184, "especiallyLargeDefinedFor", r"^4 у статтях (185) (187) та (189) (191) (194) цього кодексу в особливо великих розмірах визнається", ("185", "187", "189", "191", "194"), (185, 186, 187, 189, 190, 191, 194)),
+    (11172, "especiallyLargeUsedIn", r"або якщо вони заподіяли шкоду в (особливо великих розмірах)$", ("особливо великих розмірах",), (399,)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
@@ -93,7 +99,7 @@ GUARDS = [
     ("symbolsSanctions", r"^кара\S+ обмеженням волі на строк до п.?яти років або позбавленням волі на той самий строк з конфіскацією майна або без такої$", [3207, 12060, 12084]),
 ]
 
-EXPECTED_COUNTS = {'reference': 745, 'selfReference': 553, 'pin': 26}
+EXPECTED_COUNTS = {'reference': 745, 'selfReference': 553, 'pin': 31}
 EXPECTED_TALLIES = {'byKind': {'article': 196, 'bareArticle': 335, 'other': 68, 'part': 110, 'point': 36},
  'notInForce': [],
  'anchorMissing': [],
@@ -153,6 +159,18 @@ EXTRA_LEAN = [
     "/-- The definition of extortion names four articles; article 369-2 uses the term and is not one. -/",
     "theorem extortion_is_used_outside_its_definition :",
     "    influenceWithExtortion.all (fun a => !extortionDefinedFor.contains a) = true := by",
+    "  decide",
+    "",
+    "/-- Two more terms used in an article the definition does not name: «уразливий стан» in",
+    "article 258-1, «особливо великі розміри» in article 399. -/",
+    "theorem terms_used_outside_their_definitions :",
+    "    vulnerableStateUsedIn.all (fun a => !vulnerableStateDefinedFor.contains a) = true ∧",
+    "      especiallyLargeUsedIn.all (fun a => !especiallyLargeDefinedFor.contains a) = true := by",
+    "  decide",
+    "",
+    "/-- The note to article 201-2 names one set of things for the first threshold and another",
+    "for the second. -/",
+    "theorem aid_note_thresholds : aidNoteObjects = [350, 1000] := by",
     "  decide",
     "",
 ]

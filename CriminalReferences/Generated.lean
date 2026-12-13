@@ -1374,6 +1374,16 @@ def influenceWithExtortion : List Nat := [3690200]
 def officialsDefinedFor : List Nat := [3680500]
 /-- Line 10467: особою уповноваженою на виконання функцій держави або місцевого самоврядування. -/
 def enrichmentSubject : List Nat := [3680500]
+/-- Line 5712: гуманітарної допомоги благодійних пожертв або безоплатної допомоги / товарів безоплатної допомоги або грошової допомоги. -/
+def aidNoteObjects : List Nat := [350, 1000]
+/-- Line 4191: 149 / 303. -/
+def vulnerableStateDefinedFor : List Nat := [1490000, 3030000]
+/-- Line 7206: уразливого стану особи. -/
+def vulnerableStateUsedIn : List Nat := [2580100]
+/-- Line 5184: 185 / 187 / 189 / 191 / 194. -/
+def especiallyLargeDefinedFor : List Nat := [185, 186, 187, 189, 190, 191, 194]
+/-- Line 11172: особливо великих розмірах. -/
+def especiallyLargeUsedIn : List Nat := [399]
 
 theorem reference_count : references.length = 745 := rfl
 theorem self_reference_count : selfReferences.length = 553 := rfl
@@ -1458,6 +1468,18 @@ theorem confiscation_for_a_lesser_offence : symbolsSanction = [5] ∧ confiscati
 /-- The definition of extortion names four articles; article 369-2 uses the term and is not one. -/
 theorem extortion_is_used_outside_its_definition :
     influenceWithExtortion.all (fun a => !extortionDefinedFor.contains a) = true := by
+  decide
+
+/-- Two more terms used in an article the definition does not name: «уразливий стан» in
+article 258-1, «особливо великі розміри» in article 399. -/
+theorem terms_used_outside_their_definitions :
+    vulnerableStateUsedIn.all (fun a => !vulnerableStateDefinedFor.contains a) = true ∧
+      especiallyLargeUsedIn.all (fun a => !especiallyLargeDefinedFor.contains a) = true := by
+  decide
+
+/-- The note to article 201-2 names one set of things for the first threshold and another
+for the second. -/
+theorem aid_note_thresholds : aidNoteObjects = [350, 1000] := by
   decide
 
 end CriminalReferences.Generated

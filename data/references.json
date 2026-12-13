@@ -16668,6 +16668,70 @@
       "values": [
         3680500
       ]
+    },
+    {
+      "line": 5712,
+      "name": "aidNoteObjects",
+      "words": [
+        "гуманітарної допомоги благодійних пожертв або безоплатної допомоги",
+        "товарів безоплатної допомоги або грошової допомоги"
+      ],
+      "values": [
+        350,
+        1000
+      ]
+    },
+    {
+      "line": 4191,
+      "name": "vulnerableStateDefinedFor",
+      "words": [
+        "149",
+        "303"
+      ],
+      "values": [
+        1490000,
+        3030000
+      ]
+    },
+    {
+      "line": 7206,
+      "name": "vulnerableStateUsedIn",
+      "words": [
+        "уразливого стану особи"
+      ],
+      "values": [
+        2580100
+      ]
+    },
+    {
+      "line": 5184,
+      "name": "especiallyLargeDefinedFor",
+      "words": [
+        "185",
+        "187",
+        "189",
+        "191",
+        "194"
+      ],
+      "values": [
+        185,
+        186,
+        187,
+        189,
+        190,
+        191,
+        194
+      ]
+    },
+    {
+      "line": 11172,
+      "name": "especiallyLargeUsedIn",
+      "words": [
+        "особливо великих розмірах"
+      ],
+      "values": [
+        399
+      ]
     }
   ],
   "guards": [
@@ -16737,7 +16801,7 @@
   "counts": {
     "reference": 745,
     "selfReference": 553,
-    "pin": 26
+    "pin": 31
   },
   "tallies": {
     "byKind": {
